@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-094540-1EB0-SunSexticQuarticTwelve",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dcbcece03616a2627b64f28bc12c8e07a1f07d1a69b33dfb1199d615ba791ba4",
+      "source": {
+        "revision": "20ab1851b7e6cb7ab1a764c9b6eaed9913bd5b10",
+        "path": "README.md",
+        "sha256": "81aa79e93a6fa763957841495a606cfefeddc5d664bfef93e8755f31cbe4fa21",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line twelve, Conjecture four, second part.",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
+      },
+      "reading": {
+        "en": {
+          "statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,64),(1,11,12),(1,11,60),(2,1,25)$,\n\n$(2,1,65),(2,11,4),(2,11,20),(2,11,60)$,\n\n$(4,2,9),(4,7,64),(5,11,60),(6,1,10)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^6+y^2+\\frac{bz^4+w^2}{m}\\,?$$",
+          "title": "Twelve coefficient triples for a sixth power, a fourth power and two squares",
+          "value": "Each listed denominator and its accompanying weights must work for all nonnegative inputs."
+        },
+        "zh": {
+          "statement": "从下列有序三元组中任取一组 $(a,b,m)$。\n\n$(1,7,64),(1,11,12),(1,11,60),(2,1,25)$，\n\n$(2,1,65),(2,11,4),(2,11,20),(2,11,60)$，\n\n$(4,2,9),(4,7,64),(5,11,60),(6,1,10)$。\n\n对每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^6+y^2+\\frac{bz^4+w^2}{m}\\,?$$",
+          "title": "六次幂、四次幂和两个平方的十二组系数",
+          "value": "每个列出的分母和相应的权重都要适用于所有非负整数。"
+        }
+      }
+    }
+  }
 }
