@@ -1,0 +1,12 @@
+(1, 7, 64) first missing: None
+(1, 11, 12) first missing: None
+(1, 11, 60) first missing: None
+(2, 1, 25) first missing: None
+(2, 1, 65) first missing: None
+(2, 11, 4) first missing: None
+(2, 11, 20) first missing: None
+(2, 11, 60) first missing: None
+(4, 2, 9) first missing: None
+(4, 7, 64) first missing: None
+(5, 11, 60) first missing: None
+(6, 1, 10) first missing: None
