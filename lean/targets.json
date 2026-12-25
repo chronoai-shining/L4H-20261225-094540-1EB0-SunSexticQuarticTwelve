@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "dcbcece03616a2627b64f28bc12c8e07a1f07d1a69b33dfb1199d615ba791ba4",
-      "source": {
-        "revision": "20ab1851b7e6cb7ab1a764c9b6eaed9913bd5b10",
-        "path": "README.md",
-        "sha256": "81aa79e93a6fa763957841495a606cfefeddc5d664bfef93e8755f31cbe4fa21",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line twelve, Conjecture four, second part.",
-        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
-      },
       "reading": {
         "en": {
           "statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,64),(1,11,12),(1,11,60),(2,1,25)$,\n\n$(2,1,65),(2,11,4),(2,11,20),(2,11,60)$,\n\n$(4,2,9),(4,7,64),(5,11,60),(6,1,10)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^6+y^2+\\frac{bz^4+w^2}{m}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "六次幂、四次幂和两个平方的十二组系数",
           "value": "每个列出的分母和相应的权重都要适用于所有非负整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+        "correspondence": {
+          "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Membership selects one allowed coefficient or ordered triple. The witnesses can depend on this choice and the input.",
+          "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+          "hypotheses": "An explicitly listed form and any nonnegative integer.",
+          "reviewer": "site-review-VQkSSeKuoXAKazCkxCew_9BHwO73Ywa4_toJWipkpSE",
+          "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+          "source_statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,64),(1,11,12),(1,11,60),(2,1,25)$,\n\n$(2,1,65),(2,11,4),(2,11,20),(2,11,60)$,\n\n$(4,2,9),(4,7,64),(5,11,60),(6,1,10)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^6+y^2+\\frac{bz^4+w^2}{m}\\,?$$"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+        "evidence": {
+          "audit_sha256": "2e0a01c8510b7b7c8264d6898962fd2ce9a93a1be82b6b7c9ac2c73f3ca546aa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8be124af081f3e95929a5647c32786b7c6fd9389deb5a398a007e07e59fae590"
+        },
+        "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+        "preparer": "site-publication-20ab1851b7e6cb7ab1a764c9b6eaed9913bd5b10",
+        "reviewer": "site-review-VQkSSeKuoXAKazCkxCew_9BHwO73Ywa4_toJWipkpSE",
+        "source_sha256": "81aa79e93a6fa763957841495a606cfefeddc5d664bfef93e8755f31cbe4fa21",
+        "target_digest": "dcbcece03616a2627b64f28bc12c8e07a1f07d1a69b33dfb1199d615ba791ba4"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line twelve, Conjecture four, second part.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+        "revision": "20ab1851b7e6cb7ab1a764c9b6eaed9913bd5b10",
+        "sha256": "81aa79e93a6fa763957841495a606cfefeddc5d664bfef93e8755f31cbe4fa21"
+      },
+      "state": "ready",
+      "target_digest": "dcbcece03616a2627b64f28bc12c8e07a1f07d1a69b33dfb1199d615ba791ba4"
     }
   }
 }

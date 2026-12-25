@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+      "clause": "inputs",
+      "conclusion": "Each form has an outer sixth power and square, and a numerator fourth power and square.",
+      "definitions": "Natural input includes zero and each witness can depend on the input.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural input includes zero and each witness can depend on the input.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Every natural input is quantified for each of the twelve ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line twelve. Natural input includes zero and each witness can depend on the input.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+      "clause": "witness",
+      "conclusion": "Each form has an outer sixth power and square, and a numerator fourth power and square.",
+      "definitions": "Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Every natural input is quantified for each of the twelve ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line twelve. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+      "clause": "order",
+      "conclusion": "Each form has an outer sixth power and square, and a numerator fourth power and square.",
+      "definitions": "The tuple or parameter positions are preserved exactly when read from left to right.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The tuple or parameter positions are preserved exactly when read from left to right.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Every natural input is quantified for each of the twelve ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line twelve. The tuple or parameter positions are preserved exactly when read from left to right.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+      "clause": "first",
+      "conclusion": "Each form has an outer sixth power and square, and a numerator fourth power and square.",
+      "definitions": "The initial six triples keep their source order and include the distinct denominator twenty-five and sixty-five choices.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The initial six triples keep their source order and include the distinct denominator twenty-five and sixty-five choices.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Every natural input is quantified for each of the twelve ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line twelve. The initial six triples keep their source order and include the distinct denominator twenty-five and sixty-five choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+      "clause": "last",
+      "conclusion": "Each form has an outer sixth power and square, and a numerator fourth power and square.",
+      "definitions": "The final six ordered triples are all present, including the terminal denominator ten.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The final six ordered triples are all present, including the terminal denominator ten.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Every natural input is quantified for each of the twelve ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line twelve. The final six ordered triples are all present, including the terminal denominator ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+      "clause": "identity",
+      "conclusion": "Each form has an outer sixth power and square, and a numerator fourth power and square.",
+      "definitions": "The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Every natural input is quantified for each of the twelve ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line twelve. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8be124af081f3e95929a5647c32786b7c6fd9389deb5a398a007e07e59fae590",
+  "repository": "lean4human/L4H-20261225-094540-1EB0-SunSexticQuarticTwelve",
+  "reviewer_operation": "site-review-VQkSSeKuoXAKazCkxCew_9BHwO73Ywa4_toJWipkpSE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against line twelve of the pinned author edition and both translations. Every natural input is quantified for each of the twelve ordered parameter triples. Each form has an outer sixth power and square, and a numerator fourth power and square. All twelve denominators are positive and the all-zero tuple works for every choice at zero.",
+  "source_digest": "81aa79e93a6fa763957841495a606cfefeddc5d664bfef93e8755f31cbe4fa21",
+  "target_id": "proposition"
+}
